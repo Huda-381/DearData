@@ -1,20 +1,35 @@
+Table data;
+
 void setup() {
   size(600, 600);
-  background(255);
-  noStroke();
+  background(0);
 
-  Table table = loadTable("mydata copy.csv", "header");
+  data = loadTable("mydata.csv", "header");
 
-  int i = 0;
-  for (TableRow row : table.rows()) {
-    String hex = row.getString("hex");
-    color c = unhex("FF" + hex.substring(1));
+  if (data == null) {
+    println("CSV not found!");
+    return;
+  }
+
+  println("CSV loaded!");
+  int count = 0;
+  for (int i = 0; i < data.getRowCount(); i++) {
+
+    String hex = data.getString(i, "Hex");
+
+    if (hex == null || hex.length() != 7) {
+      continue;
+    }
+
+    int c = 0xFF000000 | unhex(hex.substring(1));
+
+    int x = 60 + (count % 7) * 75;
+    int y = 60 + (count / 7) * 75;
+
     fill(c);
+    noStroke();
 
-    float x = (i % 10) * 60 + 30;
-    float y = (i / 10) * 60 + 30;
-    ellipse(x, y, 50, 50);
-
-    i++;
+    ellipse(x, y, 45, 45);
+    count++;
   }
 }
