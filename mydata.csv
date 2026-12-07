@@ -1,29 +1,100 @@
 Date,Time,Object,Hex
-18/10/2026,13:00,bulb,#fff5b5
-20/10/2026,13:56,chair,#fafa00
-23/10/2026,15:14,wig,#ffff4d
-23/10/2026,17:21,banner,#fff1a
-24/10/2026,08:17,banana,#f0d160
-24/10/2026,12:44,poster,#ebc034
-24/10/2026,16:20,dress,#ebe534
-25/10/2026,11:30,double yellow line,#f2db44
-25/10/2026,19:35,car,#f0d032
-26/10/2026,13:21,leaf,#f0c432
-26/10/2026,16:04,sweet wrapper,#f0d632
-26/10/2026,21:23,highlighter,#edf032
-26/10/2026,23:26,bananas,#f0d160
-27/10/2026,09:50,high visibility jacket,#edf032
-27/10/2026,11:19,artifical flower,#f5ed05
-27/10/2026,11:58,straw,#f5f51d
-27/10/2026,14:02,banana,#f0d160
-28/10/2026,19:46,pikachu figurine,#ede213
-28/10/2026,19:46,pompomurin figurine,#faeb48
-29/10/2026,09:11,pineapple,#faef19
-29/10/2026,16:38,banana,#f0d160
-29/10/2026,22:03,bath towel,#d1c32c
-30/10/2026,13:16,phone case,#f5e427
-30/10/2026,20:34,teddy bear bow tie,#f5d927
-31/10/2026,10:08,high visibility jacket,#edf032
-31/10/2026,14:17,highlighter,#edf032
-01/11/2026,23:11,sticker,#f5cc27
-
+18/10/2026,13:00,bulb, #fff5b5
+20/10/2026,13:56,chair, #fafa00
+23/10/2026,15:14,wig, #ffff4d
+23/10/2026,17:21,banner, #fff1a8
+24/10/2026,08:17,banana, #f0d160
+24/10/2026,12:44,poster, #ebc034
+24/10/2026,16:20,dress, #ebe534
+25/10/2026,11:30,double yellow line, #f2db44
+25/10/2026,19:35,car, #f0d032
+26/10/2026,13:21,leaf, #f0c432
+26/10/2026,16:04,sweet wrapper, #f0d632
+26/10/2026,21:23,highlighter, #edf032
+26/10/2026,23:26,bananas, #f0d160
+27/10/2026,09:50,high visibility jacket, #edf032
+27/10/2026,11:19,artifical flower, #f5ed05
+27/10/2026,11:58,straw, #f5f51d
+27/10/2026,14:02,banana, #f0d160
+28/10/2026,19:46,pikachu figurine, #ede213
+28/10/2026,19:46,pompomurin figurine, #faeb48
+29/10/2026,09:11,pineapple, #faef19
+29/10/2026,16:38,banana, #f0d160
+29/10/2026,22:03,bath towel, #d1c32c
+30/10/2026,13:16,phone case, #f5e427
+30/10/2026,20:34,teddy bear bow tie, #f5d927
+31/10/2026,10:08,high visibility jacket, #edf032
+31/10/2026,14:17,highlighter, #edf032
+01/11/2026,23:11,sticker, #f5cc27
+02/11/2026,18:09,bus, #f6e15e	
+02/11/2026,19:37,rubber duck, #d2a72b	
+03/11/2026,11:14,pencil, #d3ca25	
+03/11/2026,20:03,post it note, #edf85f	
+03/11/2026,21:09,logo, #eada2a	
+04/11/2026,09:39,scarf, #e4bc20	
+04/11/2026,11:37,mug, #d5ca46	
+04/11/2026,22:37,tape, #d3dc39	
+05/11/2026,12:59,hoodie, #efe05c	
+05/11/2026,15:05,figurine, #f9ea31	
+05/11/2026,17:38,scarf, #d9e451	
+06/11/2026,09:46,paint, #fef827	
+06/11/2026,10:53,mug, #f1c747	
+06/11/2026,18:21,light bulb,#ebe529
+07/11/2026,12:47,drink, #f9d53e	
+07/11/2026,17:45,candle, #d2b81e	
+07/11/2026,19:10,post it note, #dbd02e	
+08/11/2026,12:05,cheese, #dbbb44	
+08/11/2026,13:28,rubber duck, #d7c23f	
+08/11/2026,16:45,poster, #f9e141	
+09/11/2026,13:16,balloon, #e9ce50	
+09/11/2026,18:08,sunflower, #ede730	
+09/11/2026,22:57,hoodie, #e8f009	
+10/11/2026,09:06,cereal box, #d5ae49	
+10/11/2026,14:04,shoes, #c9d631	
+10/11/2026,20:25,sunflower, #eed955	
+11/11/2026,08:04,road sign, #d1d723	
+11/11/2026,19:38,candle, #f8e057	
+11/11/2026,23:30,road sign, #f3d854	
+12/11/2026,10:44,cereal box, #f5fa32	
+12/11/2026,19:09,sweater, #f3ec0c	
+12/11/2026,23:53,sticker, #dad52c	
+13/11/2026,14:51,notebook, #f5d23c	
+13/11/2026,15:34,butter, #eede31	
+13/11/2026,23:22,cheese, #f5f105	
+14/11/2026,16:12,cereal box, #e5de08	
+14/11/2026,19:05,milkshake, #dabc44	
+14/11/2026,23:39,cereal box, #c4d123	
+15/11/2026,10:53,notebook, #f5eb0d	
+15/11/2026,22:25,eraser, #d8d64f	
+15/11/2026,23:56,nail polish, #e0b416
+16/11/2026,08:09,balloon, #efe235	
+16/11/2026,08:51,cushion, #dbe923	
+16/11/2026,23:42,lemon, #e1ea4f	
+17/11/2026,12:03,pencil, #dee63d	
+17/11/2026,17:32,rubber duck, #ddb927	
+17/11/2026,21:55,ice cream, #d2a90e	
+18/11/2026,08:55,jacket, #d1c045	
+18/11/2026,13:09,scarf, #ead41d	
+18/11/2026,21:52,bin lid, #e0e930	
+19/11/2026,16:02,mug, #eaea30	
+19/11/2026,22:20,road sign, #e8dd30	
+19/11/2026,23:50,notebook, #d3d30d	
+20/11/2026,16:59,shoelace, #f7e50a	
+20/11/2026,21:07,rubber duck, #efd743	
+20/11/2026,22:32,bin, #fcea37	
+21/11/2026,10:13,cushion, #faf119	
+21/11/2026,19:09,tights, #e6ca50	
+21/11/2026,20:56,tape, #f7de05	
+22/11/2026,18:33,umbrella, #d4ca2b	
+22/11/2026,19:01,highlighter, #f1d336	
+22/11/2026,21:32,mug, #e1ca36	
+23/11/2026,11:05,road sign, #f4d95e	
+23/11/2026,12:52,road sign, #f6d80d	
+23/11/2026,20:09,scarf, #e7d72f	
+24/11/2026,10:16,hoodie, #dbe033	
+24/11/2026,10:17,mug, #e4b11f	
+24/11/2026,16:01,high visibility jacket, #d4cb14	
+25/11/2026,11:10,post it note, #fbdc53	
+25/11/2026,14:18,lemon, #ddc620	
+25/11/2026,21:59,umbrella, #cad322	
+26/11/2026,16:02,notebook, #eab11c	
